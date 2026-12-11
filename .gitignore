@@ -1,0 +1,21 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Vector database
+chroma_db/
+
+# Generated files
+*.npy
+chunks.txt
+extracted_text.txt
+
+# PDF files
+*.pdf
+
+# Environment files
+.env
+
+# IDE files
+.vscode/
