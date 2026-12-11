@@ -1,0 +1,6 @@
+
+streamlit
+PyMuPDF
+chromadb
+ollama
+sentence-transformers
